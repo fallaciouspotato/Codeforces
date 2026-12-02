@@ -38,7 +38,7 @@ int main(){
         }
     }
  
-    // checking
+    // checking for ans
  
     for(int i = 0; i < m; i++){
         for(int j = 0; j < n; j++){
