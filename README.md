@@ -6,15 +6,18 @@
 
 | Total Problems | Topics |
 |---|---|
-| 6 | 4 |
+| 8 | 7 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [brute force](#brute-force) (1)
+- [brute force](#brute-force) (2)
 - [dp](#dp) (2)
-- [implementation](#implementation) (5)
+- [greedy](#greedy) (1)
+- [hashing](#hashing) (1)
+- [implementation](#implementation) (6)
+- [math](#math) (1)
 - [strings](#strings) (2)
 
 ---
@@ -23,6 +26,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/4/A%20-%20Watermelon/solution.cpp) |
 | 894A | [QAQ](https://codeforces.com/contest/894/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/894/A%20-%20QAQ/solution.cpp) |
 
 ### dp
@@ -32,6 +36,18 @@
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.cpp) |
 | 894A | [QAQ](https://codeforces.com/contest/894/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/894/A%20-%20QAQ/solution.cpp) |
 
+### greedy
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 486B | [OR in Matrix](https://codeforces.com/contest/486/problem/B) | 1300 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/486/B%20-%20OR%20in%20Matrix/solution.cpp) |
+
+### hashing
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 486B | [OR in Matrix](https://codeforces.com/contest/486/problem/B) | 1300 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/486/B%20-%20OR%20in%20Matrix/solution.cpp) |
+
 ### implementation
 
 | # | Problem | Difficulty | Solution |
@@ -39,8 +55,15 @@
 | 118A | [String Task](https://codeforces.com/contest/118/problem/A) | 1000 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/118/A%20-%20String%20Task/solution.cpp) |
 | 144A | [Arrival of the General](https://codeforces.com/contest/144/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/144/A%20-%20Arrival%20of%20the%20General/solution.cpp) |
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.cpp) |
+| 486B | [OR in Matrix](https://codeforces.com/contest/486/problem/B) | 1300 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/486/B%20-%20OR%20in%20Matrix/solution.cpp) |
 | 785A | [Anton and Polyhedrons](https://codeforces.com/contest/785/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/785/A%20-%20Anton%20and%20Polyhedrons/solution.cpp) |
 | 1030A | [In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/1030/A%20-%20In%20Search%20of%20an%20Easy%20Problem/solution.cpp) |
+
+### math
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/4/A%20-%20Watermelon/solution.cpp) |
 
 ### strings
 
