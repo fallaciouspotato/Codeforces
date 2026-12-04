@@ -6,15 +6,15 @@
 
 | Total Problems | Topics |
 |---|---|
-| 10 | 8 |
+| 11 | 8 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [bitmasks](#bitmasks) (1)
-- [brute force](#brute-force) (2)
-- [dp](#dp) (2)
+- [bitmasks](#bitmasks) (2)
+- [brute force](#brute-force) (3)
+- [dp](#dp) (3)
 - [greedy](#greedy) (2)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (7)
@@ -28,6 +28,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1095C | [Powers Of Two](https://codeforces.com/contest/1095/problem/C) | 1400 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/1095/C%20-%20Powers%20Of%20Two/solution.cpp) |
+| 1097B | [Petr and a Combination Lock](https://codeforces.com/contest/1097/problem/B) | 1200 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/1097/B%20-%20Petr%20and%20a%20Combination%20Lock/solution.cpp) |
 
 ### brute force
 
@@ -35,6 +36,7 @@
 |---|---------|------------|----------|
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/4/A%20-%20Watermelon/solution.cpp) |
 | 894A | [QAQ](https://codeforces.com/contest/894/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/894/A%20-%20QAQ/solution.cpp) |
+| 1097B | [Petr and a Combination Lock](https://codeforces.com/contest/1097/problem/B) | 1200 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/1097/B%20-%20Petr%20and%20a%20Combination%20Lock/solution.cpp) |
 
 ### dp
 
@@ -42,6 +44,7 @@
 |---|---------|------------|----------|
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.cpp) |
 | 894A | [QAQ](https://codeforces.com/contest/894/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/894/A%20-%20QAQ/solution.cpp) |
+| 1097B | [Petr and a Combination Lock](https://codeforces.com/contest/1097/problem/B) | 1200 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/1097/B%20-%20Petr%20and%20a%20Combination%20Lock/solution.cpp) |
 
 ### greedy
 
