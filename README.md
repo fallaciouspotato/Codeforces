@@ -6,12 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 26 | 10 |
+| 27 | 11 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [Uncategorized](#uncategorized) (1)
 - [bitmasks](#bitmasks) (2)
 - [brute force](#brute-force) (7)
 - [constructive algorithms](#constructive-algorithms) (1)
@@ -24,6 +25,12 @@
 - [strings](#strings) (2)
 
 ---
+
+### Uncategorized
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
 
 ### bitmasks
 
