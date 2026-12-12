@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 29 | 11 |
+| 30 | 11 |
 
 ---
 
@@ -16,8 +16,8 @@
 - [bitmasks](#bitmasks) (2)
 - [brute force](#brute-force) (7)
 - [constructive algorithms](#constructive-algorithms) (1)
-- [dp](#dp) (4)
-- [greedy](#greedy) (6)
+- [dp](#dp) (5)
+- [greedy](#greedy) (7)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (19)
 - [math](#math) (7)
@@ -67,6 +67,7 @@
 | 894A | [QAQ](https://codeforces.com/contest/894/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/894/A%20-%20QAQ/solution.cpp) |
 | 1097B | [Petr and a Combination Lock](https://codeforces.com/contest/1097/problem/B) | 1200 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/1097/B%20-%20Petr%20and%20a%20Combination%20Lock/solution.cpp) |
 | 1420C1 | [Pokémon Army (easy version)](https://codeforces.com/contest/1420/problem/C1) | 1300 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/1420/C1%20-%20Pok%C3%A9mon%20Army%20(easy%20version)/solution.cpp) |
+| 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.cpp) |
 
 ### greedy
 
@@ -78,6 +79,7 @@
 | 1391B | [Fix You](https://codeforces.com/contest/1391/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/1391/B%20-%20Fix%20You/solution.cpp) |
 | 1420C1 | [Pokémon Army (easy version)](https://codeforces.com/contest/1420/problem/C1) | 1300 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/1420/C1%20-%20Pok%C3%A9mon%20Army%20(easy%20version)/solution.cpp) |
 | 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.cpp) |
+| 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/fallaciouspotato/Codeforces/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.cpp) |
 
 ### hashing
 
